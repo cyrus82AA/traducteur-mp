@@ -17,6 +17,14 @@ dans n'importe quelle application (Word, navigateur, messagerie…).
 
 ## Installation (Windows)
 
+### Option 1 — sans rien installer (recommandé)
+
+1. Va sur la page [**Releases**](https://github.com/cyrus82AA/traducteur-mp/releases) du dépôt.
+2. Télécharge **`Dictee.exe`** de la dernière version.
+3. Double-clique dessus : l'application démarre, rien d'autre à installer.
+
+### Option 2 — avec Python
+
 1. Installe [Python 3.11+](https://www.python.org/downloads/) en cochant
    « Add python.exe to PATH ».
 2. Dans un terminal, depuis le dossier du projet :
